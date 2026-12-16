@@ -4,7 +4,9 @@ Current Modules:
 - Machine Learning Technologies
 - Cloud Application Development
 - Computer Vision
+
 Final Year Project:
+
 "To what extent can SLMs be used to provide pedagogical debugging support to novice programmers, while avoiding premature solution leakage"
 
 ## 🌐 Socials:
