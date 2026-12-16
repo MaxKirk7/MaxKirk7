@@ -1,6 +1,11 @@
 # 💫 About Me:
 👨‍🎓 Third Year Computer Science (with AI MEng) at UoS<br>🔬 Particularly interested in ML, AI and Data Science
-
+Current Modules:
+- Machine Learning Technologies
+- Cloud Application Development
+- Computer Vision
+Final Year Project:
+"To what extent can SLMs be used to provide pedagogical debugging support to novice programmers, while avoiding premature solution leakage"
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/MaxKirk7) 
